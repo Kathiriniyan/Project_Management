@@ -1,0 +1,9 @@
+{
+  "extends": "@nexusbuild/config-tsconfig/nestjs.json",
+  "compilerOptions": {
+    "baseUrl": "./",
+    "noEmit": true
+  },
+  "include": ["prisma/seed/**/*.ts"],
+  "exclude": ["node_modules", "dist"]
+}

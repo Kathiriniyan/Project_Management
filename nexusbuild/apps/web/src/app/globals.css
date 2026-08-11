@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* All colors as space-separated RGB triplets so Tailwind's opacity
+       modifiers (bg-brand-500/15) work — see tailwind.config.ts, which
+       wraps each of these in rgb(var(--x) / <alpha-value>). */
+
+    /* Brand — the amber that runs through the whole app */
+    --brand-50: 255 247 235;
+    --brand-100: 255 237 209;
+    --brand-200: 255 215 158;
+    --brand-300: 255 190 102;
+    --brand-400: 255 167 51;
+    --brand-500: 245 147 0;
+    --brand-600: 217 122 0;
+    --brand-700: 179 97 0;
+
+    /* Sidebar / dark surfaces */
+    --sidebar: 22 27 34;
+    --sidebar-hover: 33 38 45;
+    --sidebar-border: 45 51 59;
+    --sidebar-fg: 201 209 217;
+    --sidebar-fg-dim: 139 148 158;
+
+    /* App surfaces */
+    --bg: 245 246 247;
+    --surface: 255 255 255;
+    --border: 229 231 235;
+    --border-strong: 209 213 219;
+
+    /* Text */
+    --fg: 20 24 31;
+    --fg-muted: 91 100 114;
+    --fg-subtle: 138 147 160;
+
+    /* Status palette */
+    --status-planning: 168 85 247;
+    --status-progress: 59 130 246;
+    --status-hold: 245 147 0;
+    --status-completed: 34 197 94;
+    --status-cancelled: 148 163 184;
+    --status-pending: 234 179 8;
+    --status-approved: 34 197 94;
+    --status-ordered: 59 130 246;
+    --status-delivered: 245 147 0;
+    --status-rejected: 239 68 68;
+    --status-blocked: 239 68 68;
+
+    --priority-low: 148 163 184;
+    --priority-medium: 100 116 139;
+    --priority-high: 245 147 0;
+    --priority-urgent: 239 68 68;
+
+    --radius: 0.5rem;
+  }
+
+  body {
+    background: rgb(var(--bg));
+    color: rgb(var(--fg));
+  }
+}
